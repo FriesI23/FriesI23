@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fries_I23&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1820, Total Commits  (last year) : 687, Total PRs: 789, Total Issues: 73, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 1821, Total Commits  (last year) : 687, Total PRs: 789, Total Issues: 73, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 13.681534550572957;
+        stroke-dashoffset: 13.680337332635023;
       }
     }
   
