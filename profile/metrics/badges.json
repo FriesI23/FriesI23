@@ -4,20 +4,20 @@
     "cask-third-party": 4,
     "scoop-apps": 2
   },
-  "flathubInstalls": 6937,
+  "flathubInstalls": 6952,
   "flathubVersion": "1.27.25+214",
-  "followers": 79,
+  "followers": 80,
   "pubDownloads": {
-    "adaptive_actions": 1180,
-    "dart_transmission_rpc": 88,
-    "flutter_adaptive_sidebar": 1599,
-    "great_list_view_plus": 443,
-    "ios_window_control_layout": 4169,
+    "adaptive_actions": 1166,
+    "dart_transmission_rpc": 79,
+    "flutter_adaptive_sidebar": 1473,
+    "great_list_view_plus": 447,
+    "ios_window_control_layout": 4137,
     "named_html_color": 26,
-    "native_natural_sort": 913,
-    "simple_heatmap_calendar": 1337,
-    "simple_webdav_client": 992,
-    "win2iana_tz_converter": 956
+    "native_natural_sort": 900,
+    "simple_heatmap_calendar": 1301,
+    "simple_webdav_client": 986,
+    "win2iana_tz_converter": 962
   },
   "pubLikes": {
     "adaptive_actions": 1,
