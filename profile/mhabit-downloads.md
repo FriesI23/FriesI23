@@ -1,15 +1,15 @@
 # Table Habit distribution statistics
 
-**347,722 reported downloads** across the sources below. The latest source observation is 2026-12-14.
+**349,105 reported downloads** across the sources below. The latest source observation is 2026-12-15.
 
-**8,462 downloads over 30 days** (2026-11-06 to 2026-12-05). Flathub and IzzyOnDroid contribute daily counts for the same 30 dates. Downloads can include repeat downloads and updates.
+**8,270 downloads over 30 days** (2026-11-12 to 2026-12-11). Flathub and IzzyOnDroid contribute daily counts for the same 30 dates. Downloads can include repeat downloads and updates.
 
 | Download source | Cumulative | Cumulative coverage | 30 days | 30-day coverage | Status |
 | --- | ---: | --- | ---: | --- | --- |
-| [GitHub Releases](https://github.com/FriesI23/mhabit/releases) | 52,827 | 2023-04-26 to 2026-12-14 | — | — | Reported |
-| [IzzyOnDroid](https://stats.izzyondroid.org/#app-trends?app=io.github.friesi23.mhabit) | 77,588 | 2024-12-08 to 2026-12-05 | 4,769 | 2026-11-06 to 2026-12-05 | Last available report |
-| [Flathub](https://flathub.org/apps/io.github.friesi23.mhabit) | 28,414 | 2025-07-17 to 2026-12-11 | 3,693 | 2026-11-06 to 2026-12-05 | Reported |
-| [F-Droid](https://grote.gitlab.io/fdroid-metrics-distilled/apps/io.github.friesi23.mhabit.json) | 188,893 | 2024-01-29 to 2026-11-29 | — | — | Last available report |
+| [GitHub Releases](https://github.com/FriesI23/mhabit/releases) | 53,226 | 2023-04-26 to 2026-12-15 | — | — | Reported |
+| [IzzyOnDroid](https://stats.izzyondroid.org/#app-trends?app=io.github.friesi23.mhabit) | 78,040 | 2024-12-08 to 2026-12-11 | 4,674 | 2026-11-12 to 2026-12-11 | Reported |
+| [Flathub](https://flathub.org/apps/io.github.friesi23.mhabit) | 28,434 | 2025-07-17 to 2026-12-12 | 3,596 | 2026-11-12 to 2026-12-11 | Reported |
+| [F-Droid](https://grote.gitlab.io/fdroid-metrics-distilled/apps/io.github.friesi23.mhabit.json) | 189,405 | 2024-01-29 to 2026-12-06 | — | — | Reported |
 
 A dash means an exact count or date range is unavailable. Each cumulative figure ends on its own last reported date.
 
