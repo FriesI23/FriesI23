@@ -4,20 +4,20 @@
     "cask-third-party": 4,
     "scoop-apps": 2
   },
-  "flathubInstalls": 7067,
+  "flathubInstalls": 7078,
   "flathubVersion": "1.27.27+216",
   "followers": 80,
   "pubDownloads": {
     "adaptive_actions": 1455,
-    "dart_transmission_rpc": 97,
-    "flutter_adaptive_sidebar": 1311,
-    "great_list_view_plus": 1017,
-    "ios_window_control_layout": 4362,
-    "named_html_color": 61,
-    "native_natural_sort": 1224,
-    "simple_heatmap_calendar": 1686,
-    "simple_webdav_client": 1165,
-    "win2iana_tz_converter": 1431
+    "dart_transmission_rpc": 88,
+    "flutter_adaptive_sidebar": 1264,
+    "great_list_view_plus": 1052,
+    "ios_window_control_layout": 4230,
+    "named_html_color": 59,
+    "native_natural_sort": 1177,
+    "simple_heatmap_calendar": 1625,
+    "simple_webdav_client": 1112,
+    "win2iana_tz_converter": 1401
   },
   "pubLikes": {
     "adaptive_actions": 1,
@@ -58,7 +58,7 @@
     "named_html_color": 3,
     "native_natural_sort": 1,
     "rfc4918-cn": 4,
-    "simple_heatmap_calendar": 23,
+    "simple_heatmap_calendar": 24,
     "simple_webdav_client": 13,
     "win2iana_tz_converter": 3
   }
