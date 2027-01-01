@@ -1,12 +1,12 @@
 # Table Habit distribution statistics
 
-**358,107 reported downloads** across the sources below. The latest source observation is 2026-12-31.
+**358,361 reported downloads** across the sources below. The latest source observation is 2027-01-01.
 
 **8,320 downloads over 30 days** (2026-11-16 to 2026-12-15). Flathub and IzzyOnDroid contribute daily counts for the same 30 dates. Downloads can include repeat downloads and updates.
 
 | Download source | Cumulative | Cumulative coverage | 30 days | 30-day coverage | Status |
 | --- | ---: | --- | ---: | --- | --- |
-| [GitHub Releases](https://github.com/FriesI23/mhabit/releases) | 59,082 | 2023-04-26 to 2026-12-31 | — | — | Reported |
+| [GitHub Releases](https://github.com/FriesI23/mhabit/releases) | 59,336 | 2023-04-26 to 2027-01-01 | — | — | Reported |
 | [IzzyOnDroid](https://stats.izzyondroid.org/#app-trends?app=io.github.friesi23.mhabit) | 78,962 | 2024-12-08 to 2026-12-15 | 5,084 | 2026-11-16 to 2026-12-15 | Last available report |
 | [Flathub](https://flathub.org/apps/io.github.friesi23.mhabit) | 30,307 | 2025-07-17 to 2026-12-27 | 3,236 | 2026-11-16 to 2026-12-15 | Reported |
 | [F-Droid](https://grote.gitlab.io/fdroid-metrics-distilled/apps/io.github.friesi23.mhabit.json) | 189,756 | 2024-01-29 to 2026-12-13 | — | — | Last available report |
